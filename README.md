@@ -15,7 +15,7 @@ There is also a the [updates-and-fixes](https://github.com/jonasschmedtmann/comp
 **A:** If you're new to GitHub and just want to download the entire code, hit the green button saying "Code", and then choose the "Download ZIP" option. If you can't see the button (on mobile), use [this link](https://github.com/jonasschmedtmann/complete-javascript-course/archive/master.zip) instead.
 
 ### Q2: I'm stuck! Where do I get help?
-
+eed
 **A:** Have you actually tried to fix the problem on your own? **Have you compared your code to the final code?** If you failed fixing your problem, please **post a detailed description of the problem to the Q&A area of that video over at Udemy**, along with a [codepen](https://codepen.io/pen/) containing your code. You will get help there. Please don't send me a personal message or email to fix coding problems.
 
 ### Q3: What VSCode theme are you using?
