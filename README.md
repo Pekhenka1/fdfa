@@ -11,7 +11,7 @@ There is also a the [updates-and-fixes](https://github.com/jonasschmedtmann/comp
 ## FAQ
 
 ### Q1: How do I download the files?
-
+ee
 **A:** If you're new to GitHub and just want to download the entire code, hit the green button saying "Code", and then choose the "Download ZIP" option. If you can't see the button (on mobile), use [this link](https://github.com/jonasschmedtmann/complete-javascript-course/archive/master.zip) instead.
 
 ### Q2: I'm stuck! Where do I get help?
